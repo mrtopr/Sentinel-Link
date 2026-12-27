@@ -17,8 +17,8 @@ Built for a **Hackathon**, the platform leverages real-time communication, geosp
 ### 🔗 Application
 
 - **Frontend (Vercel):** [https://sentinel-link-xxys.vercel.app](https://sentinel-link-web.vercel.app/)
-- **Backend API (Render):** [https://sentinellink-backend.onrender.com](https://sentinellink-backend.onrender.com)
-- **API Health Check:** [https://sentinellink-backend.onrender.com/health](https://sentinellink-backend.onrender.com/health)
+- **Backend API (Render):** [https://sentinellink-backend.onrender.com](https://sentinel-link.onrender.com/)
+- **API Health Check:** [https://sentinellink-backend.onrender.com/health](https://sentinel-link.onrender.com/health)
 
 ### 💻 Source Code
 
